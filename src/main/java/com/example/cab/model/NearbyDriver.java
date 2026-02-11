@@ -1,0 +1,1 @@
+package com.example.cab.model; public record NearbyDriver(String driverId,double latitude,double longitude){}
