@@ -1,9 +1,9 @@
 
 server:
-  port: 8092
+  port: 8084
 spring:
   application:
-    name: cab-availability-service
+    name: cab-service
 
 eureka:
   client:

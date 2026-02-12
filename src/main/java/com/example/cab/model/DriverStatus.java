@@ -1,1 +1,7 @@
-package com.example.cab.model; public enum DriverStatus{AVAILABLE,BUSY;}
+package com.example.cab.model;
+
+public enum DriverStatus {
+    AVAILABLE,
+    BUSY,
+    OFFLINE
+}
